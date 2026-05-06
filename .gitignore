@@ -1,0 +1,22 @@
+# Lokale Konfiguration mit privaten Daten - NICHT ins Repo!
+config.json
+
+# Logs
+*.log
+
+# Test-Outputs
+test-output/
+*.zip
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store

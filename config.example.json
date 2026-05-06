@@ -1,0 +1,25 @@
+{
+  "_kommentar": "BEISPIEL-Config. Nach Anpassung als config.json (ohne example) speichern. Wird beim ersten Start automatisch erzeugt - direktes Editieren nicht nötig.",
+
+  "import": {
+    "vertrauenswuerdige_absender_domains": [
+      "beispiel-firma.de",
+      "partner-firma.de"
+    ],
+    "betreff_filter": [
+      "S/MIME",
+      "Zertifikat",
+      "Personenzertifikat"
+    ],
+    "suchzeitraum_tage": 30
+  },
+
+  "export": {
+    "ziel_pfad": "\\\\server\\share\\SMIME\\Ausgang",
+    "dateiname_schema": "{nachname}-{vorname}_{datum}.zip"
+  },
+
+  "outlook": {
+    "kontakt_ordner_name": "S-MIME"
+  }
+}
