@@ -22,7 +22,7 @@ Speziell für Steuerberatungen, Kanzleien und ähnliche Umgebungen mit häufigem
 
 ## Installation
 
-1. Letztes Release von [Releases](https://github.com/StefanDiller/smime-tool/releases/latest) herunterladen
+1. Letztes Release von [Releases](https://github.com/StefanDiller/outlook-smime-helper/releases/latest) herunterladen
 2. ZIP an einen Ort entpacken (lokal oder Netzlaufwerk)
 3. `SMIME-Tool starten.bat` doppelklicken
 

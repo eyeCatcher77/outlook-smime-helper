@@ -43,7 +43,7 @@ Kurzanleitung für Releases dieses Tools.
 
 5. **Versions-Check verifizieren**
    - Nach Push der `version.txt` auf `main`: in einer alten Tool-Version den Update-Hinweis testen
-   - URL für Check: `https://raw.githubusercontent.com/StefanDiller/smime-tool/main/version.txt`
+   - URL für Check: `https://raw.githubusercontent.com/StefanDiller/outlook-smime-helper/main/version.txt`
 
 ## Hotfix-Releases
 

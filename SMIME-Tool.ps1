@@ -23,7 +23,7 @@
 .NOTES
     Autor:   Stefan Diller
     Lizenz:  MIT
-    Repo:    https://github.com/StefanDiller/smime-tool
+    Repo:    https://github.com/StefanDiller/outlook-smime-helper
     Version: 1.0.0
 
     Voraussetzung: Outlook (klassisch) installiert und gestartet beim Importieren.
@@ -32,8 +32,8 @@
 # --- Setup -------------------------------------------------------------------
 
 $Script:AppVersion = '1.0.0'
-$Script:VersionCheckUrl = 'https://raw.githubusercontent.com/StefanDiller/smime-tool/main/version.txt'
-$Script:ReleasesUrl     = 'https://github.com/StefanDiller/smime-tool/releases/latest'
+$Script:VersionCheckUrl = 'https://raw.githubusercontent.com/StefanDiller/outlook-smime-helper/main/version.txt'
+$Script:ReleasesUrl     = 'https://github.com/StefanDiller/outlook-smime-helper/releases/latest'
 
 Add-Type -AssemblyName PresentationFramework
 Add-Type -AssemblyName System.Windows.Forms
@@ -464,7 +464,7 @@ function Show-HelpDialog {
                 </TextBlock>
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,16">
                     Quellcode &amp; Updates:
-                    <Hyperlink x:Name="LnkRepo" NavigateUri="https://github.com/StefanDiller/smime-tool">github.com/StefanDiller/smime-tool</Hyperlink>
+                    <Hyperlink x:Name="LnkRepo" NavigateUri="https://github.com/StefanDiller/outlook-smime-helper">github.com/StefanDiller/outlook-smime-helper</Hyperlink>
                 </TextBlock>
 
             </StackPanel>
@@ -624,7 +624,7 @@ function Import-CertificatesFromZip {
     param([string]$ZipPath, $Config)
 
     $stats = @{ Added = 0; Updated = 0; Skipped = 0; Errors = 0 }
-    $tempDir = Join-Path $env:TEMP ("smime-" + [Guid]::NewGuid().ToString('N'))
+    $tempDir = Join-Path $env:TEMP ("smime-tool-" + [Guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory -Path $tempDir -Force | Out-Null
 
     try {
@@ -679,7 +679,7 @@ function Import-CertificatesFromZip {
 
 function Save-AttachmentToTemp {
     param($Attachment)
-    $tempZip = Join-Path $env:TEMP ("smime-mail-" + [Guid]::NewGuid().ToString('N') + ".zip")
+    $tempZip = Join-Path $env:TEMP ("smime-tool-mail-" + [Guid]::NewGuid().ToString('N') + ".zip")
     $Attachment.SaveAsFile($tempZip)
     return $tempZip
 }
@@ -736,7 +736,7 @@ function Build-ExportFileName {
 function Export-CertificateToZip {
     param($Cert, [string]$OutputPath)
 
-    $tempDir = Join-Path $env:TEMP ("smime-export-" + [Guid]::NewGuid().ToString('N'))
+    $tempDir = Join-Path $env:TEMP ("smime-tool-export-" + [Guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory -Path $tempDir -Force | Out-Null
 
     try {
@@ -926,7 +926,7 @@ function Get-OwnCertStatusText {
 function Get-DefaultConfig {
     return [PSCustomObject]@{
         import = [PSCustomObject]@{
-            vertrauenswuerdige_absender_domains = @('example.de')
+            vertrauenswuerdige_absender_domains = @('beispiel-firma.de')
             betreff_filter                      = @('S/MIME', 'Zertifikat', 'Personenzertifikat')
             suchzeitraum_tage                   = 30
         }
