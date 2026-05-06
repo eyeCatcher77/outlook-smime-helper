@@ -88,6 +88,4 @@ MIT — siehe [LICENSE](LICENSE).
 
 ## Autor
 
-[Stefan Diller](https://www.linkedin.com/in/stefan-diller) — Manager Office & Digitalisierung, Steuerfachangestellter
-
-Entstanden aus dem Praxis-Bedürfnis, S/MIME-Verschlüsselung in einer mittelgroßen Steuerberatung mit häufig wechselnden Mandanten-Zertifikaten effizient zu handhaben.
+[Stefan Diller]
